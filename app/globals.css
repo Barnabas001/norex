@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+:root {
+  --plum-black: #14101a;
+  --norex-plum: #4b1c46;
+  --plum-accent: #6e2c64;
+  --gold: #b8893b;
+  --champagne: #e4c878;
+  --ivory: #f5efe6;
+  --ink: #2c2630;
+}
+
+@theme inline {
+  --color-plum-black: var(--plum-black);
+  --color-norex-plum: var(--norex-plum);
+  --color-plum-accent: var(--plum-accent);
+  --color-gold: var(--gold);
+  --color-champagne: var(--champagne);
+  --color-ivory: var(--ivory);
+  --color-ink: var(--ink);
+  --font-display: "Clash Display", sans-serif;
+  --font-body: "General Sans", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--plum-black);
+  color: var(--ivory);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: var(--gold);
+  color: var(--plum-black);
+}
+
+.keyline {
+  position: relative;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--gold) 15%, var(--gold) 85%, transparent);
+  width: 100%;
+}
+.keyline::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -7px;
+  width: 16px;
+  height: 16px;
+  background: var(--plum-black);
+  border-right: 2px solid var(--gold);
+  border-bottom: 2px solid var(--gold);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.animate-marquee {
+  animation: marquee 28s linear infinite;
+}
+
+@keyframes drift {
+  from { transform: translate(0, 0) scale(1); }
+  to { transform: translate(-30px, 40px) scale(1.1); }
+}
+
+/* Swipe-fill button: a solid edge sweeps in on hover instead of a static color change */
+.btn-swipe {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.btn-swipe::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--fill, var(--gold));
+  transform: translateX(-101%);
+  transition: transform 0.45s cubic-bezier(0.65, 0, 0.35, 1);
+  z-index: -1;
+}
+.btn-swipe:hover::before {
+  transform: translateX(0);
+}
+
+.focus-ring:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
