@@ -28,6 +28,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
 }
 
 body {
@@ -35,6 +36,12 @@ body {
   color: var(--ivory);
   font-family: var(--font-body);
   -webkit-font-smoothing: antialiased;
+  /* Safety net: no single element (a stray fixed-width block, an
+     off-canvas panel, a too-wide table, etc.) should ever be able to
+     force horizontal scroll on the page, even if it slips past
+     responsive styles elsewhere. */
+  overflow-x: hidden;
+  width: 100%;
 }
 
 ::selection {
