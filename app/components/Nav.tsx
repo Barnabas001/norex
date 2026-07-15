@@ -17,8 +17,6 @@ export function Nav() {
   const [open, setOpen] = useState(false);
   const pathname = usePathname();
 
-  // Close the mobile menu on route change, and whenever the viewport
-  // grows past the mobile breakpoint (so it can't get stuck open).
   useEffect(() => {
     setOpen(false);
   }, [pathname]);
@@ -53,7 +51,6 @@ export function Nav() {
           <Wordmark className="text-xl text-ivory" />
         </Link>
 
-        {/* Full link row — visible from md up */}
         <ul className="hidden items-center gap-1 md:flex md:gap-2">
           {links.map((l) => (
             <li key={l.href}>
@@ -67,7 +64,6 @@ export function Nav() {
           ))}
         </ul>
 
-        {/* Hamburger — visible below md */}
         <button
           type="button"
           onClick={() => setOpen((v) => !v)}
@@ -79,7 +75,7 @@ export function Nav() {
           <span className="relative block h-4 w-5">
             <span
               className={`absolute left-0 top-0 h-[1.5px] w-full bg-ivory transition-transform duration-300 ${
-                open ? "translate-y-[7px] rotate-45" : ""
+                open ? "translate-y-1.75 rotate-45" : ""
               }`}
             />
             <span
@@ -89,7 +85,7 @@ export function Nav() {
             />
             <span
               className={`absolute bottom-0 left-0 h-[1.5px] w-full bg-ivory transition-transform duration-300 ${
-                open ? "-translate-y-[7px] -rotate-45" : ""
+                open ? "-translate-y-1.75 -rotate-45" : ""
               }`}
             />
           </span>
