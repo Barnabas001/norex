@@ -70,7 +70,7 @@ export default function Terms() {
           Where a Service requires an account or client portal login, you&rsquo;re responsible for
           keeping your login credentials confidential and for all activity under your account. Let
           us know immediately at{" "}
-          <a href="mailto:hello@norexmedia.com">hello@norexmedia.com</a> if you suspect
+          <a href="mailto:support@norexmedia.com">support@norexmedia.com</a> if you suspect
           unauthorized access.
         </p>
       </Section>
@@ -203,7 +203,7 @@ export default function Terms() {
       <Section heading="17. Contact">
         <p>
           Questions about these terms can be sent to{" "}
-          <a href="mailto:hello@norexmedia.com">hello@norexmedia.com</a>, or via our{" "}
+          <a href="mailto:support@norexmedia.com">support@norexmedia.com</a>, or via our{" "}
           <Link href="/contact">contact page</Link>.
         </p>
       </Section>

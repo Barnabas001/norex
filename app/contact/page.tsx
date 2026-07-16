@@ -30,7 +30,7 @@ export default function Contact() {
           <div className="mt-10 flex items-center gap-3">
             <KeyMark className="h-8 w-8" />
             <div className="text-sm text-ivory/60">
-              <p>hello@norexmedia.com</p>
+              <p>support@norexmedia.com</p>
               <p>Lagos, Nigeria &middot; operating globally</p>
             </div>
           </div>

@@ -56,7 +56,7 @@ export function FeatureSplit() {
               Contact us
             </Link>
             <div className="text-sm text-ivory/60">
-              <span className="text-ivory/40">Talk to us &middot;</span> hello@norexmedia.com
+              <span className="text-ivory/40">Talk to us &middot;</span> support@norexmedia.com
             </div>
           </div>
         </Reveal>

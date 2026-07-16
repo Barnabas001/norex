@@ -101,13 +101,13 @@ export default function Privacy() {
 
       <Section heading="7. Your choices &amp; rights">
         <ul>
-          <Bullet>You can unsubscribe from marketing emails at any time using the link in each email, or by emailing <a href="mailto:hello@norexmedia.com">hello@norexmedia.com</a>.</Bullet>
+          <Bullet>You can unsubscribe from marketing emails at any time using the link in each email, or by emailing <a href="mailto:support@norexmedia.com">support@norexmedia.com</a>.</Bullet>
           <Bullet>If you have a Norex Academy or client portal account, you can update your details by logging in and editing your account settings.</Bullet>
           <Bullet>Depending on your location, you may have the right to request access, correction, or deletion of your personal information, object to certain processing, or withdraw consent.</Bullet>
         </ul>
         <p>
           To exercise any of these rights, contact us at{" "}
-          <a href="mailto:hello@norexmedia.com">hello@norexmedia.com</a>. You also have the right
+          <a href="mailto:support@norexmedia.com">support@norexmedia.com</a>. You also have the right
           to lodge a complaint with your local data protection authority.
         </p>
       </Section>
@@ -165,7 +165,7 @@ export default function Privacy() {
       <Section heading="14. Contact us">
         <p>
           For any privacy-related questions, reach us at{" "}
-          <a href="mailto:hello@norexmedia.com">hello@norexmedia.com</a> or via our{" "}
+          <a href="mailto:support@norexmedia.com">support@norexmedia.com</a> or via our{" "}
           <Link href="/contact">contact page</Link>.
         </p>
       </Section>

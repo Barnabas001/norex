@@ -13,7 +13,7 @@ export default function RefundPolicy() {
       eyebrow="Legal"
       title="Return & Refund Policy"
       updated="July 13, 2026"
-      intro="At Norex Media, we're committed to delivering work our clients can prove — across Norex Agency & Media, Norex Tech & AI, and Norex Academy. We want you satisfied with what you receive. If something falls short, contact us at hello@norexmedia.com and our team will work to resolve it."
+      intro="At Norex Media, we're committed to delivering work our clients can prove — across Norex Agency & Media, Norex Tech & AI, and Norex Academy. We want you satisfied with what you receive. If something falls short, contact us at support@norexmedia.com and our team will work to resolve it."
     >
       <Section heading="Our commitment">
         <p>
@@ -63,7 +63,7 @@ export default function RefundPolicy() {
 
       <Section heading="3. How to request a refund">
         <p>
-          Email <a href="mailto:hello@norexmedia.com">hello@norexmedia.com</a> with your order or
+          Email <a href="mailto:support@norexmedia.com">support@norexmedia.com</a> with your order or
           invoice reference, the product or service purchased, and the reason for your request. We
           aim to respond within 3 business days.
         </p>
@@ -97,7 +97,7 @@ export default function RefundPolicy() {
       <Section heading="7. Questions">
         <p>
           For anything not covered here, reach out via{" "}
-          <a href="mailto:hello@norexmedia.com">hello@norexmedia.com</a> or our{" "}
+          <a href="mailto:support@norexmedia.com">support@norexmedia.com</a> or our{" "}
           <Link href="/contact">contact page</Link>, and we&rsquo;ll work it out with you directly.
         </p>
       </Section>
