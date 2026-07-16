@@ -2,7 +2,7 @@ import { KeyMark } from "./KeyMark";
 
 export function HeroArt() {
   return (
-    <div className="relative mx-auto aspect-[4/5] w-full max-w-md md:mx-0">
+    <div className="relative mx-auto aspect-4/5 w-full max-w-md md:mx-0">
       {/* Abstract key-art panel: stands in for photography until real brand
           assets land, using the brief's own "linework system" direction. */}
       <div
